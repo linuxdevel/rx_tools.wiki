@@ -13,11 +13,9 @@ Example on how to send a new center frequency to rx_tools is in file src/rx_sdr_
 #include <sys/ipc.h> 
 #include <sys/msg.h>
 #include "mqueue.h"
-
 int main(int argc, char **argv) {
 	int qid;
         int rc;
-        //char *msg = NULL;
         
         qid = mqueue_open();
         
