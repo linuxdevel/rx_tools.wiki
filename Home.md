@@ -9,7 +9,6 @@ This version of rx_tools currently supports changing the center frequency while 
 The way it works is that a client sends rx_tools a message with a new center frequency. rx_tools then change the center frequency and continues to stream samples.
 Example on how to send a new center frequency to rx_tools is in file src/rx_sdr_ipc.c:
 
-`
 #include <stdio.h> 
 #include <sys/ipc.h> 
 #include <sys/msg.h>
@@ -33,4 +32,3 @@ int main(int argc, char **argv) {
         
         return 0;
 }
-`
